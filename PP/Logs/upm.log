@@ -1,0 +1,53 @@
+[2026-11-30T08:41:04.680Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.11f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 29784 --ipc-path Unity-Upm-29784 -l 2 --log-file C:\\Users\\nonam\\OneDrive\\Belgeler\\GitHub\\PP-\\PP/Logs/upm.log
+[2026-11-30T08:41:04.726Z][INFO] IPC server started (IPC path=Unity-Upm-29784).
+[2026-11-30T08:41:04.727Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-29784.
+[2026-11-30T08:41:15.178Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:41:15.503Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T08:41:15.520Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:41:15.581Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-11-30T08:41:15.650Z][INFO] config:project:get-registries --> 200 (147 ms)
+[2026-11-30T08:41:15.920Z][INFO] project:list-packages --> 200 (742 ms)
+[2026-11-30T08:41:15.921Z][INFO] project:list-packages --> 200 (401 ms)
+[2026-11-30T08:41:18.327Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.2].
+[2026-11-30T08:41:18.327Z][WARN] Requested version [2.8.4] for package [com.unity.splines] overridden by minimum version [2.9.2].
+[2026-11-30T08:41:18.328Z][INFO] project:resolve-packages --> 200 (2747 ms)
+[2026-11-30T08:41:54.385Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:41:54.436Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:41:54.569Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:41:54.600Z][INFO] project:list-packages --> 200 (215 ms)
+[2026-11-30T08:41:54.692Z][INFO] project:list-packages --> 200 (256 ms)
+[2026-11-30T08:41:54.755Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T08:41:54.763Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-11-30T08:41:54.781Z][INFO] project:list-packages --> 200 (212 ms)
+[2026-11-30T08:42:45.835Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:45.940Z][INFO] project:list-packages --> 200 (105 ms)
+[2026-11-30T08:42:47.319Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:47.413Z][INFO] project:list-packages --> 200 (94 ms)
+[2026-11-30T08:42:50.083Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:50.118Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:50.253Z][INFO] project:list-packages --> 200 (170 ms)
+[2026-11-30T08:42:50.291Z][INFO] project:list-packages --> 200 (173 ms)
+[2026-11-30T08:42:50.315Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:50.421Z][INFO] project:list-packages --> 200 (106 ms)
+[2026-11-30T08:42:50.503Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T08:42:50.507Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T08:42:57.700Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:57.711Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T08:42:57.833Z][INFO] project:list-packages --> 200 (122 ms)
+[2026-11-30T08:43:00.000Z][INFO] project:list-packages --> 200 (2300 ms)

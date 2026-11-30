@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Image source="project://database/Assets/fsocty.jpg?fileID=2800000&amp;guid=ae5352ba515d9654496fa2a2a977faca&amp;type=3#fsocty"/>
+    <ui:Button text="Sound 1" name="ButtonOne" style="width: 510px; align-self: center;"/>
+    <ui:Button text="Sound 2" name="ButtonTwo" style="width: 510px; align-self: center;"/>
+    <ui:Button text="Sound 3" name="ButtonThree" style="width: 510px; align-self: center;"/>
+    <ui:Button text="Sound 4" name="ButtonFour" style="width: 510px; align-self: center;"/>
+</ui:UXML>
